@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Senja - Rasa, Cerita & Suasana Terbaik di Purwokerto</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Animate On Scroll (AOS) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts: Poppins & Playfair Display -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        h1, h2, h3, .font-heading { font-family: 'Playfair Display', serif; }
+        
+        /* Animasi Kustom untuk Ikon WA */
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(34, 197, 94, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+        .animate-pulse-green {
+            animation: pulse-green 2s infinite;
+        }
+
+        /* Hover Effect untuk Gambar Galeri */
+        .gallery-item img {
+            transition: transform 0.5s ease;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800 antialiased overflow-x-hidden">
+
+    <!-- ============================================ -->
+    <!-- 1. NAVBAR (Sticky & Transparent effect)      -->
+    <!-- ============================================ -->
+    <nav class="fixed top-0 w-full bg-stone-950/80 backdrop-blur-lg text-stone-100 z-50 border-b border-stone-800/50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-tight text-amber-400 font-heading flex items-center gap-2 group">
+                <i data-lucide="coffee" class="group-hover:animate-bounce"></i> 
+                <span>Kopi<span class="text-white font-light">Senja</span></span>
+            </a>
+            <div class="hidden md:flex gap-8 text-sm font-medium tracking-wide">
+                <a href="#tentang" class="hover:text-amber-400 transition relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-amber-400 after:left-0 after:-bottom-1 hover:after:w-full after:transition-all">Tentang</a>
+                <a href="#menu" class="hover:text-amber-400 transition relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-amber-400 after:left-0 after:-bottom-1 hover:after:w-full after:transition-all">Menu</a>
+                <a href="#galeri" class="hover:text-amber-400 transition relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-amber-400 after:left-0 after:-bottom-1 hover:after:w-full after:transition-all">Suasana</a>
+                <a href="#lokasi" class="hover:text-amber-400 transition relative after:content-[''] after:absolute after:w-0 after:h-0.5 after:bg-amber-400 after:left-0 after:-bottom-1 hover:after:w-full after:transition-all">Kontak</a>
+            </div>
+            <a href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja,%20saya%20ingin%20reservasi" target="_blank" 
+               class="bg-amber-500 hover:bg-amber-600 text-stone-950 px-5 py-2.5 rounded-full text-sm font-semibold transition-all flex items-center gap-2 hover:scale-105 shadow-lg shadow-amber-500/20">
+                <i data-lucide="calendar-days" class="w-4 h-4"></i> Reservasi Cepat
+            </a>
+        </div>
+    </nav>
+
+    <!-- ============================================ -->
+    <!-- 2. HERO SECTION (Dynamic & Welcoming)        -->
+    <!-- ============================================ -->
+    <section class="relative h-screen flex items-center justify-center text-center bg-cover bg-center px-6" style="background-image: linear-gradient(to bottom, rgba(0,0,0,0.8), rgba(28,25,23,0.9)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2070');">
+        <div class="max-w-4xl text-white" data-aos="fade-up" data-aos-duration="1000">
+            <div class="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/30 text-amber-400 px-4 py-1 rounded-full text-xs font-medium uppercase tracking-widest mb-6 backdrop-blur-sm">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Pusat Kota Purwokerto
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight tracking-tight">Lebih Dari Sekadar Kopi, <span class="text-amber-400">Ini Tentang Cerita.</span></h1>
+            <p class="text-stone-300 text-lg md:text-xl mb-10 max-w-2xl mx-auto font-light leading-relaxed">Temukan kehangatan racikan kopi lokal pilihan dan hidangan lezat dalam suasana paling *cozy* di kota ini. Cocok untuk santai, kerja, atau berkumpul.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-5">
+                <a href="#menu" class="bg-amber-500 hover:bg-amber-600 text-stone-950 px-8 py-4 rounded-xl font-semibold text-base transition-all hover:scale-105 shadow-xl shadow-amber-500/20 flex items-center justify-center gap-2">
+                    <i data-lucide="book-open-check" class="w-5 h-5"></i> Eksplor Menu
+                </a>
+                <a href="#lokasi" class="bg-white/10 hover:bg-white/20 text-white px-8 py-4 rounded-xl font-medium text-base border border-white/20 transition-all backdrop-blur-sm flex items-center justify-center gap-2">
+                    <i data-lucide="route" class="w-5 h-5"></i> Lihat Rute
+                </a>
+            </div>
+        </div>
+        <a href="#tentang" class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white/50 hover:text-white animate-bounce transition">
+            <i data-lucide="chevrons-down" class="w-8 h-8"></i>
+        </a>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 3. TENTANG / USP (Informatif & Ringkas)       -->
+    <!-- ============================================ -->
+    <section id="tentang" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="relative" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1974" alt="Barista working" class="rounded-3xl shadow-2xl z-10 relative">
+                    <div class="absolute -bottom-8 -left-8 bg-amber-100 w-64 h-64 rounded-full -z-0"></div>
+                </div>
+                <div data-aos="fade-left">
+                    <hr class="w-20 border-t-4 border-amber-400 mb-6">
+                    <h2 class="text-4xl md:text-5xl font-bold text-stone-950 mb-6 leading-tight">Rumah Kedua Bagi Pencinta Kopi</h2>
+                    <p class="text-stone-600 mb-8 leading-relaxed">Berdiri sejak 2018, **Kopi Senja** hadir membawa misi menyajikan biji kopi terbaik nusantara dengan sentuhan kasih sayang barista lokal. Kami bukan hanya tempat makan, tapi ruang aman untuk berbagi inspirasi.</p>
+                    
+                    <div class="grid grid-cols-2 gap-6 text-sm">
+                        <div class="flex items-center gap-3 bg-stone-100 p-4 rounded-xl border border-stone-200">
+                            <i data-lucide="award" class="w-8 h-8 text-amber-600"></i>
+                            <div>
+                                <span class="font-semibold text-stone-950">Biji Kopi Premium</span>
+                                <p class="text-xs text-stone-500">Pilihan Single Origin</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 bg-stone-100 p-4 rounded-xl border border-stone-200">
+                            <i data-lucide="wifi" class="w-8 h-8 text-amber-600"></i>
+                            <div>
+                                <span class="font-semibold text-stone-950">Koneksi Cepat</span>
+                                <p class="text-xs text-stone-500">Nyaman untuk WFC</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 4. MENU ANDALAN (Menarik & Visual)           -->
+    <!-- ============================================ -->
+    <section id="menu" class="py-24 bg-stone-100 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-amber-600 text-sm font-semibold uppercase tracking-widest">Paling Favorit</span>
+                <h2 class="text-4xl md:text-5xl font-bold text-stone-950 mt-2">Menu Istimewa Kami</h2>
+                <p class="text-stone-600 mt-4 max-w-xl mx-auto">Dari kopi susu kekinian hingga makanan berat yang *ngangenin*, semua diracik dengan bahan segar.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Item 1 -->
+                <div class="bg-white rounded-3xl shadow-lg border border-stone-200 overflow-hidden group transition-all hover:shadow-2xl hover:-translate-y-2" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600" alt="Es Kopi Gula Aren" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <span class="absolute top-4 right-4 bg-amber-500 text-stone-950 text-xs font-bold px-3 py-1.5 rounded-full shadow-lg">Best Seller</span>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-stone-950 mb-2">Es Kopi Senja Utama</h3>
+                        <p class="text-stone-600 text-sm mb-6 leading-relaxed">Espresso ganda Arabika + susu segar + gula aren asli pilihan. Lembut dan *strong*.</p>
+                        <div class="flex justify-between items-center bg-stone-50 p-4 rounded-xl border border-stone-100">
+                            <span class="text-2xl font-extrabold text-amber-600">Rp 22k</span>
+                            <a href="https://wa.me/6281234567890?text=Saya%20mau%20pesan%20Es%20Kopi%20Senja%20Utama" target="_blank" class="bg-stone-900 hover:bg-stone-700 text-white text-xs font-semibold px-4 py-2.5 rounded-lg transition">Pesan via WA</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-white rounded-3xl shadow-lg border border-stone-200 overflow-hidden group transition-all hover:shadow-2xl hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=600" alt="Manual Brew V60" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-stone-950 mb-2">Manual Brew V60</h3>
+                        <p class="text-stone-600 text-sm mb-6 leading-relaxed">Biji kopi arabika *seasonal* (Gayo/Kintamani). Menonjolkan karakter rasa yang kompleks.</p>
+                        <div class="flex justify-between items-center bg-stone-50 p-4 rounded-xl border border-stone-100">
+                            <span class="text-2xl font-extrabold text-amber-600">Rp 25k</span>
+                            <a href="https://wa.me/6281234567890?text=Saya%20mau%20pesan%20Manual%20Brew%20V60" target="_blank" class="bg-stone-900 hover:bg-stone-700 text-white text-xs font-semibold px-4 py-2.5 rounded-lg transition">Pesan via WA</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-white rounded-3xl shadow-lg border border-stone-200 overflow-hidden group transition-all hover:shadow-2xl hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=600" alt="Nasi Goreng Rempah" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-stone-950 mb-2">Nasi Goreng Rempah</h3>
+                        <p class="text-stone-600 text-sm mb-6 leading-relaxed">Resep rahasia rempah tradisional + telur mata sapi + kerupuk Udang. Gurih mantap!</p>
+                        <div class="flex justify-between items-center bg-stone-50 p-4 rounded-xl border border-stone-100">
+                            <span class="text-2xl font-extrabold text-amber-600">Rp 30k</span>
+                            <a href="https://wa.me/6281234567890?text=Saya%20mau%20pesan%20Nasi%20Goreng%20Rempah" target="_blank" class="bg-stone-900 hover:bg-stone-700 text-white text-xs font-semibold px-4 py-2.5 rounded-lg transition">Pesan via WA</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 5. GALERI SUASANA (Animatif & Estetis)       -->
+    <!-- ============================================ -->
+    <section id="galeri" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-stone-950">Sudut Kenyamanan Kita</h2>
+                <p class="text-stone-600 mt-4 max-w-xl mx-auto">Intip suasana hangat Kopi Senja. Dari area *outdoor* yang asri hingga *indoor* yang tenang.</p>
+            </div>
+
+            <!-- Bento Grid Gallery Style -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 gallery-container">
+                <div class="gallery-item overflow-hidden rounded-2xl shadow-md h-60 col-span-2 md:col-span-1" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?q=80&w=600" alt="Suasana Indoor 1" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item overflow-hidden rounded-2xl shadow-md h-60 row-span-2" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=600" alt="Area Outdoor" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item overflow-hidden rounded-2xl shadow-md h-60" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?q=80&w=600" alt="Suasana Indoor 2" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item overflow-hidden rounded-2xl shadow-md h-60 col-span-2 md:col-span-1" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?q=80&w=600" alt="Bar Area" class="w-full h-full object-cover">
+                </div>
+                <div class="gallery-item overflow-hidden rounded-2xl shadow-md h-60 col-span-2" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?q=80&w=1000" alt="Window Seats" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 6. LOKASI & JAM BUKA (Informatif & Jelas)     -->
+    <!-- ============================================ -->
+    <section id="lokasi" class="py-24 bg-stone-950 text-stone-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <!-- Info Operasional -->
+                <div class="lg:col-span-5 space-y-10" data-aos="fade-right">
+                    <div>
+                        <hr class="w-20 border-t-4 border-amber-400 mb-6">
+                        <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Mampir yuk!</h2>
+                        <p class="text-stone-400 leading-relaxed">Letak kami strategis di jantung kota Purwokerto. Mudah dijangkau dan area parkir luas.</p>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-5 bg-stone-900 p-6 rounded-2xl border border-stone-800 transition hover:border-amber-500/50 group">
+                            <div class="bg-amber-500/10 p-4 rounded-xl text-amber-400 group-hover:bg-amber-500 group-hover:text-stone-950 transition">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg text-white">Alamat</h4>
+                                <p class="text-stone-400 text-sm mt-1">Jl. Jend. Soedirman No. 123, Purwokerto, Jawa Tengah (Sebelah Bank ABC)</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-5 bg-stone-900 p-6 rounded-2xl border border-stone-800 transition hover:border-amber-500/50 group">
+                            <div class="bg-amber-500/10 p-4 rounded-xl text-amber-400 group-hover:bg-amber-500 group-hover:text-stone-950 transition">
+                                <i data-lucide="clock-3" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg text-white">Jam Operasional</h4>
+                                <div class="text-stone-400 text-sm mt-2 space-y-1">
+                                    <div class="flex justify-between gap-4"><span>Senin - Jumat</span> <span class="font-medium text-amber-400">09.00 - 23.00</span></div>
+                                    <div class="flex justify-between gap-4"><span>Sabtu - Minggu</span> <span class="font-medium text-amber-400">08.00 - 24.00</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://maps.app.goo.gl/xyz" target="_blank" class="inline-flex bg-white hover:bg-stone-200 text-stone-950 px-6 py-3 rounded-lg font-semibold text-sm items-center gap-2 transition">
+                        <i data-lucide="map" class="w-4 h-4"></i> Buka di Google Maps
+                    </a>
+                </div>
+
+                <!-- Embed Google Maps -->
+                <div class="lg:col-span-7 w-full h-[500px] rounded-3xl overflow-hidden shadow-2xl border-4 border-stone-800" data-aos="fade-left">
+                    <!-- GANTI URL SRC DIBAWAH DENGAN EMBED MAPS KEDAI ANDA -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.273767711311!2d109.24395!3d-7.4344!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e655c313f8983fb%3A0x3030bfb47d37a10!2sPurwokerto!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" 
+                        class="w-full h-full border-0 grayscales hover:grayscale-0 transition-all duration-500" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- 7. FOOTER                                    -->
+    <!-- ============================================ -->
+    <footer class="bg-stone-950 text-stone-500 py-12 border-t border-stone-800/50 text-center text-sm">
+        <div class="max-w-7xl mx-auto px-6 space-y-4">
+            <a href="#" class="text-xl font-bold tracking-tight text-amber-400 font-heading">Kopi Senja</a>
+            <p>&copy; 2026 Contoh Aja By Muhammad Farrel Pradipta. All rights reserved.</p>
+            <div class="flex justify-center gap-6 pt-2">
+                <a href="#" class="hover:text-white"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                <a href="#" class="hover:text-white"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                <a href="#" class="hover:text-white"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================ -->
+    <!-- FLOATING WA BUTTON (Pulsating)               -->
+    <!-- ============================================ -->
+    <a href="https://wa.me/6281234567890?text=Halo%20Admin%20Kopi%20Senja..." target="_blank" 
+       class="fixed bottom-8 right-8 bg-green-500 text-white p-5 rounded-full shadow-2xl z-50 transition-all hover:scale-110 animate-pulse-green flex items-center justify-center">
+        <i data-lucide="message-circle" class="w-7 h-7"></i>
+        <span class="absolute right-full mr-3 bg-white text-stone-900 text-xs font-bold px-3 py-1.5 rounded-lg shadow-lg opacity-0 hover:opacity-100 whitespace-nowrap pointer-events-none transition-opacity">Tanya Admin?</span>
+    </a>
+
+    <!-- ============================================ -->
+    <!-- SCRIPTS                                      -->
+    <!-- ============================================ -->
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Animate On Scroll JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inisialisasi Ikon
+        lucide.createIcons();
+        
+        // Inisialisasi Animasi AOS
+        AOS.init({
+            duration: 800, // durasi global
+            once: true,    // animasi hanya jalan sekali saat scroll down
+            easing: 'ease-out-back' // jenis easing
+        });
+    </script>
+</body>
+</html>
